@@ -1,0 +1,11 @@
+--- BILL ---
+Table: 2
+Order ID: 8
+
+Lassi x 1 = ₹60.0
+
+Subtotal: ₹60.0
+GST (5%): ₹3.0
+Total: ₹63.0
+
+Thank you!
